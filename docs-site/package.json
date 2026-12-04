@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node init && node scripts/build.mjs"
   },
   "devDependencies": {
     "marked": "^15.0.6"

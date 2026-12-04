@@ -6,13 +6,8 @@
 # CRITICAL — SECRETS & CREDENTIALS
 # Never commit these under any circumstances
 # =============================================================================
-.env
-.env.*
 # .env.example is safe to commit — it contains no real values
 !.env.example
-.env.local
-.env.production
-.env.staging
 
 # IdentArk-specific secrets
 identark.key
@@ -135,9 +130,6 @@ alembic.ini.local
 
 # VS Code — commit .vscode/extensions.json and .vscode/settings.json
 # only if they contain project-wide settings (not personal overrides)
-.vscode/launch.json
-.vscode/*.code-workspace
-.vscode/settings.json      # personal settings — use .vscode/settings.json.example instead
 
 # JetBrains (PyCharm, etc.)
 .idea/
@@ -237,3 +229,4 @@ TODO.local.md      # personal notes — use GitHub Issues instead
 # Local-only demos (not for public repo)
 examples/marketing_demo.py
 examples/unboarding_demo.py
+config.bat
